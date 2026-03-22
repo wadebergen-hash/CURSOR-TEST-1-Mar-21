@@ -1,0 +1,229 @@
+/* --- Variables --- */
+.name-red {
+  color: red;
+}
+
+.name-link {
+  text-decoration: none;
+}
+
+.name-link:hover {
+  text-decoration: underline;
+}
+
+.hahahaha {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 10vw, 6rem);
+  text-align: center;
+  padding: var(--space-xl) 0;
+  letter-spacing: 0.1em;
+}
+
+.back-link {
+  display: block;
+  text-align: center;
+  color: var(--color-accent);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+:root {
+  --color-bg: #faf8f5;
+  --color-surface: #ffffff;
+  --color-text: #2c2a26;
+  --color-text-muted: #6b6560;
+  --color-accent: #c45c3e;
+  --color-accent-hover: #a34a2f;
+  --color-border: #e8e4de;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --max-width: 640px;
+}
+
+/* --- Reset & Base --- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-text);
+  background: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* --- Layout --- */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--space-lg) var(--space-md);
+}
+
+/* --- Hero --- */
+.hero {
+  padding: var(--space-xl) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 600;
+  margin: 0 0 var(--space-xs);
+  letter-spacing: -0.02em;
+}
+
+.hero-tagline {
+  margin: 0;
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+}
+
+/* --- Contact --- */
+.contact {
+  padding: var(--space-xl) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.contact h2,
+.resume h2 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin: 0 0 var(--space-md);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-text-muted);
+}
+
+.contact-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm) var(--space-lg);
+}
+
+.contact-link {
+  color: var(--color-accent);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.contact-link:hover {
+  color: var(--color-accent-hover);
+}
+
+/* --- Resume --- */
+.resume {
+  padding: var(--space-xl) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.resume-section {
+  margin-bottom: var(--space-lg);
+}
+
+.resume-section:last-of-type {
+  margin-bottom: var(--space-md);
+}
+
+.resume-section h3 {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+  margin: 0 0 var(--space-sm);
+}
+
+.resume-item {
+  margin-bottom: var(--space-md);
+  padding: var(--space-md);
+  background: var(--color-surface);
+  border-radius: 8px;
+  border: 1px solid var(--color-border);
+}
+
+.resume-item:last-child {
+  margin-bottom: 0;
+}
+
+.resume-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+
+.resume-role {
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+.resume-date {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.resume-company {
+  margin: var(--space-xs) 0;
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+}
+
+.resume-desc {
+  margin: var(--space-sm) 0 0;
+  font-size: 0.95rem;
+  color: var(--color-text);
+}
+
+.skills-list {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--color-text);
+}
+
+.resume-download {
+  display: inline-block;
+  margin-top: var(--space-md);
+  padding: var(--space-sm) var(--space-md);
+  background: var(--color-accent);
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+.resume-download:hover {
+  background: var(--color-accent-hover);
+}
+
+/* --- Footer --- */
+footer {
+  padding: var(--space-lg) 0;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
